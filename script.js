@@ -4,7 +4,6 @@ const appointmentList = document.getElementById("appointmentList");
 
 let appointments = JSON.parse(localStorage.getItem("appointments")) || [];
 
-// Add a new appointment
 appointmentForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
@@ -34,6 +33,18 @@ appointmentForm.addEventListener("submit", function(event) {
 function displayAppointments() {
     appointmentList.innerHTML = "";
 
+    document.getElementById("totalAppointments").textContent = appointments.length;
+
+document.getElementById("upcomingAppointments").textContent =
+    appointments.filter(function(appointment) {
+        return appointment.status === "Upcoming";
+    }).length;
+
+document.getElementById("completedAppointments").textContent =
+    appointments.filter(function(appointment) {
+        return appointment.status === "Completed";
+    }).length;
+    
     appointments.forEach(function(appointment, index) {
         const row = document.createElement("tr");
 

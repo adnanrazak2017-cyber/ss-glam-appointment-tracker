@@ -76,3 +76,65 @@ th {
     background-color: #f8dce7;
     color: #71354d;
 }
+.summary {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.summary-box {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+}
+
+.summary-box h3 {
+    color: #c45b83;
+    font-size: 16px;
+}
+
+.summary-box p {
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+}
+td button {
+    margin: 3px;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+td button:first-child {
+    background-color: #65a985;
+}
+
+td button:nth-child(2) {
+    background-color: #d69a55;
+}
+
+td button:last-child {
+    background-color: #c45b83;
+}
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    .summary {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+
+    form {
+        max-width: 100%;
+    }
+}
