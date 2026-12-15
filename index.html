@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS Glam Appointment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>SS Glam</h1>
+    <p>Appointment Tracker</p>
+
+    <h2>Add New Appointment</h2>
+
+    <form id="appointmentForm">
+
+        <label>Customer Name</label>
+        <input type="text" id="customerName" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phoneNumber" required>
+
+        <label>Service</label>
+        <select id="service" required>
+            <option value="">Select a service</option>
+            <option value="Makeup">Makeup</option>
+            <option value="Lashes">Lashes</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" id="appointmentDate" required>
+
+        <label>Appointment Time</label>
+        <input type="time" id="appointmentTime" required>
+
+        <button type="submit">Add Appointment</button>
+
+    </form>
+    <h2>Appointments</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Phone</th>
+                <th>Service</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="appointmentList">
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
